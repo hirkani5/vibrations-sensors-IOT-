@@ -47,3 +47,6 @@ Successful execution creates:
 These four files are a smoke-test subset, not a sufficient final training dataset. They are all from one nominal load condition. The next stage should add recordings from multiple loads and keep entire recordings separate across training and testing to reduce data leakage. A diagnosis result on this benchmark does not by itself establish real-world factory performance or remaining-useful-life prediction.
 
 Dataset metadata and files: Case Western Reserve University Bearing Data Center, https://engineering.case.edu/bearingdatacenter/download-data-file
+
+PRESENTATION LINK FOR FINAL PROJECT  
+https://drive.google.com/drive/folders/1ArrNpLwxIHPDGwzSWLLzxY51xcu_Ll7F?usp=sharing
